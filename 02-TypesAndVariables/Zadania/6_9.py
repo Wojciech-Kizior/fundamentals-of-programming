@@ -1,0 +1,2 @@
+# Zadanie 6.9: odczytanie słowa zapisanego jako numery Unicode.
+print(chr(67), chr(111), chr(111), chr(108), chr(33), sep="")  # Funkcja chr() zamienia numery Unicode z powrotem na znaki, a sep="" łączy je bez spacji, dając wynik Cool!
